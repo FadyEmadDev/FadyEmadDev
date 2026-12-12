@@ -1,27 +1,32 @@
 # Fady Emad Kamal
 
-**Full-Stack .NET Developer · Cairo, Egypt**
+**Full-Stack .NET Developer** · Cairo, Egypt · [LinkedIn](https://www.linkedin.com/in/fady-emad-9559ab38a/)
 
-I build Arabic-first software for the sales, finance and HR teams at ASAS Real Estate Investment. I design the APIs and databases behind workflows like property reservations and payroll, build the web interfaces, and support the systems in production.
+At **ASAS Real Estate Investment**, I build the Arabic-first applications our sales, finance and HR teams use every day. I design SQL Server databases, build ASP.NET Core APIs and web interfaces, and support each system in production.
 
-[Connect on LinkedIn](https://www.linkedin.com/in/fady-emad-9559ab38a/)
+## Production systems at ASAS
 
-## Selected code
+- **Accounting and real estate.** I built and integrated **250+ REST endpoints** for contracts, installments, treasury and project costs. Multi-stage approvals and audit logs let the finance team trace each transaction.
+- **Sales CRM.** I built the workflow from lead assignment to property reservation. If two agents try to reserve the same unit at the same time, only one reservation goes through.
+- **HR and payroll.** I connected ZKTeco time clocks to payroll so overtime, lateness and absences feed directly into salary calculations. I also built a self-service web app for employees.
 
-| Project | What you can explore |
-| --- | --- |
-| **MURAFIK** | Follow an ESP32 sensor reading from MQTT ingestion to SQL Server storage and a live dashboard alert delivered through SignalR. [Repository](https://github.com/FadyEmadDev/MURAFIK-Wearable-Device) · [MQTT subscriber](https://github.com/FadyEmadDev/MURAFIK-Wearable-Device/blob/master/Wearable%20Device/MQTT/MqttSubscriberService.cs) |
-| **Talabat e-commerce API** | An ASP.NET Core product catalog with search, filtering and pagination via EF Core, plus shopping baskets stored in Redis. [Catalog query](https://github.com/FadyEmadDev/Talabat.APIs./blob/master/Talabat.Core/Specifications/ProductWithBrandAndTypeSpec.cs) · [Basket repository](https://github.com/FadyEmadDev/Talabat.APIs./blob/master/Talabat.Repository/BasketRepository.cs) |
-| **Melosa** | A bilingual real estate website. Switch between English and Arabic to see how the layout, navigation and content adapt to right-to-left reading. [Live site](https://melosa-mocha.vercel.app/) · [Repository](https://github.com/FadyEmadDev/Melosa) |
+## Client work
 
-## Production work at ASAS
+- **[EV MASTER Store](https://evmasterstore.ae/)** — I built a bilingual catalog for a UAE retailer. Customers can select a part on an interactive Tesla diagram and add it to their cart.
+- **[WASM](https://shopwasm.com/)** — I added Apple Pay and Google Pay through Stripe and connected the store to OTO for shipping and order tracking.
+- **[Dr. Nihal Affan](https://dr-nihal.com/)** — I built a bilingual clinic website where patients can find a branch, book a consultation and browse skincare products.
 
-- **Accounting and real estate.** I built and integrated 250+ REST endpoints across contracts, installments, treasury and other operations, with multi-stage approvals and an audit trail for financial transactions.
-- **Sales CRM.** I built lead assignment and property reservation workflows that handle concurrent requests, so two sales agents can't reserve the same unit at the same time.
-- **HR and payroll.** I connected biometric attendance records to overtime, absence and payroll calculations, and built a self-service web app for employees.
+## Technical stack
 
-## Client projects
+- **Backend and data** · C#, ASP.NET Core, Entity Framework Core, SQL Server, LINQ, SignalR
+- **Web** · JavaScript, HTML, CSS, Bootstrap, right-to-left layouts, progressive web apps
+- **Testing and delivery** · xUnit, Moq, integration tests, Git, CI/CD
 
-- **EV MASTER Store** lets Tesla owners find the right spare part by selecting a component on an interactive vehicle diagram. [Explore the catalog](https://evmasterstore.ae/)
-- **WASM** connects a mobile storefront to Stripe payments and OTO shipping, from checkout through order tracking. [Visit the store](https://shopwasm.com/)
-- **Dr. Nihal Affan** brings clinic locations, consultations and skincare products together on a bilingual site. [Visit the clinic site](https://dr-nihal.com/)
+## Certificates
+
+| Certificate | Provider | Completed |
+| --- | --- | --- |
+| [Full-Stack .NET Web Developer](https://github.com/user-attachments/assets/d78b4d1b-e832-4f6f-91df-1d357de7bc57) | Digital Egypt Pioneers (DEPI) | May 2025 |
+| [Business English, Round 2](https://github.com/user-attachments/assets/40a12850-53d4-4915-8372-c900b073f900) | DEPI and OTO Courses | May 2025 |
+| [Back-End .NET Core Diploma](https://github.com/user-attachments/assets/56250cb8-fd3f-4aeb-800d-05baa104561d) | Route IT Training Center | Nov 2024 |
+| [Web Designer](https://github.com/user-attachments/assets/0a1ccf0b-368a-49e0-a8fe-97a99ab926e0) · 120 hours · 90% | National Telecommunication Institute (NTI) | Sep 2024 |
